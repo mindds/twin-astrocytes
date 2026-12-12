@@ -11,7 +11,4 @@ umap-learn==0.5.12
 statsmodels==0.14.6
 scikit-learn==1.7.2
 matplotlib==3.8.4
-seaborn==0.13.2
-tifffile==2025.3.13
 pyarrow==19.0.1
-jupyter
