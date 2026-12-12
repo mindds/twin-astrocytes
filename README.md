@@ -2,9 +2,9 @@
 
 Code and analysis workflows for the spatial transcriptomic characterization of twin astrocytes in the human cortex in Alzheimer's disease (AD).
 
-The notebooks reproduce Figure 8 and Supplementary Figure 11 of the accompanying manuscript. 
+The notebooks reproduce **Figure 8** and **Supplementary Figure 11** of the accompanying manuscript. 
 
-The data are from Xenium 5K (5,100-gene panel) spatial transcriptomics of the inferior temporal gyrus (Brodmann area 20) of 4 control and 4 AD donors. Cells were segmented by Xenium Onboard Analysis. The dataset is described in https://doi.org/10.64898/2026.11.05.764692 (PMID: XXX).
+The data are from Xenium 5K (5,100-gene panel) spatial transcriptomics of the inferior temporal gyrus (Brodmann area 20) of 4 control and 4 AD donors. Cells were segmented by Xenium Onboard Analysis. The dataset is described in https://doi.org/10.64898/2026.11.05.764692 (PMID: 43060145).
 
 Two astrocytes form a **twin pair** when both of these hold:
 
