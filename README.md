@@ -30,44 +30,11 @@ Run the notebooks in order: notebook 01 writes the astrocyte labels that all lat
 | [07_figS11b_cell_cycle_phase](07_figS11b_cell_cycle_phase.ipynb) | Python | Cell-cycle phase scores in twin and singlet astrocytes | Suppl. 11b |
 | [08_figS11c_senescence_signatures](08_figS11c_senescence_signatures.ipynb) | R | Senescence signature module scores in twin and singlet astrocytes | Suppl. 11c |
 
-## Repository layout
-
-```
-0*.ipynb      analysis notebooks, saved with outputs; file names give the figure panels
-resources/    published gene lists used by the notebooks
-data/         input data (not tracked; see below)
-results/      tables and figures written by the notebooks (not tracked)
-```
 
 `resources/` contains:
 
 * `cell_cycle_genes_Tirosh2016.csv`: cell-cycle genes of Tirosh et al., *Science* 2016; column `phase` marks each gene as S (43 genes) or G2M (54 genes).
 * `senescence_signatures_Dehkordi2021.csv`: canonical, initiation and response senescence signatures from Dehkordi et al., *Nature Aging* 2021.
-
-## Data
-
-Raw and processed data are available at *[repository and accession, to be added]*.
-
-Place them in `data/`, or point the notebooks to another folder with the `TWIN_DATA` environment variable. The notebooks expect this layout:
-
-```
-data/
-├── xenium_cells.h5ad                       QC-filtered cells x 5,100 genes; raw counts in layers["counts"];
-│                                           obs_names are "<Donor>_<cell_id>"
-├── cell_annotation.csv                     one row per cell: Donor, Disease_Group, cell_id, x_centroid, y_centroid,
-│                                           cell_area, celltype, neu_annot (neuronal subtype), final_layer (cortical layer),
-│                                           Tangle_status, min_distance_to_plaque_boundary
-├── donor_metadata.csv                      Donor, Disease_Group (Ctrl / AD), Age, Sex
-├── cortical_layers/<Donor>.geojson         cortical layer polygons (µm; property layer_label)
-├── xenium/<Donor>/cell_boundaries.parquet  cell boundary polygons from Xenium Onboard Analysis (one folder per donor)
-└── reference/
-    ├── BA20_astrocyte_gene_detection.csv   per gene, fraction of astrocytes with detected expression (expr_frac)
-    │                                       in a BA20 single-nucleus RNA-seq reference
-    └── MTG_cell_type_markers.csv           cell-type marker genes of a middle temporal gyrus snRNA-seq reference
-                                            (group, gene, p_val_adj, log2fc, pct.1 in %)
-```
-
-Donor IDs have the form `Ctrl_Donor2097` and `AD_Donor1636`. Figures label them as `CTRL 2097` and `AD 1636`.
 
 ## Software
 
