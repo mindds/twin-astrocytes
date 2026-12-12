@@ -1,14 +1,10 @@
-# Twin astrocytes in the human cortex in Alzheimer's disease
+# Twin astrocytes in the human aging brain to Alzheimer’s disease continuum
 
 Code and analysis workflows for the spatial transcriptomic characterization of twin astrocytes in the human cortex in Alzheimer's disease (AD).
 
-The notebooks reproduce Figure 8 and Supplementary Figure 11 of the accompanying manuscript. Each notebook is saved with its outputs, so the code, numbers and figures can be read on GitHub without running anything.
+The notebooks reproduce Figure 8 and Supplementary Figure 11 of the accompanying manuscript. 
 
-> **Citation**: *[authors]*, *[title]*, Acta Neuropathologica (in press). DOI: *[to be added]*
-
-## What is a twin astrocyte?
-
-The data are from Xenium 5K (5,100-gene panel) spatial transcriptomics of the inferior temporal gyrus (Brodmann area 20) of 4 control and 4 AD donors. Cells were segmented by Xenium Onboard Analysis.
+The data are from Xenium 5K (5,100-gene panel) spatial transcriptomics of the inferior temporal gyrus (Brodmann area 20) of 4 control and 4 AD donors. Cells were segmented by Xenium Onboard Analysis. The dataset is described in https://doi.org/10.64898/2026.11.05.764692 (PMID: XXX).
 
 Two astrocytes form a **twin pair** when both of these hold:
 
@@ -79,18 +75,6 @@ The notebooks were run with:
 
 * **Python 3.10.16**: scanpy 1.11.5, anndata 0.11.4, numpy 1.26.4, pandas 2.2.2, scipy 1.12.0, shapely 2.0.7, geopandas 1.0.1, harmonypy 0.0.10, umap-learn 0.5.12, statsmodels 0.14.6, scikit-learn 1.7.2, matplotlib 3.8.4, pyarrow 19.0.1. These are pinned in [`requirements.txt`](requirements.txt).
 * **R 4.4.1**: Seurat 5.1.0, SeuratObject 5.0.2, DESeq2 1.44.0, Matrix 1.6.5, hdf5r 1.3.11, dplyr 1.1.4, tidyr 1.3.1, ggplot2 3.5.2, ggrepel 0.9.6, cowplot 1.1.3, dendextend 1.19.1. IRkernel 1.3.2 is needed to run the R notebooks in Jupyter.
-
-To set up and run:
-
-```bash
-pip install -r requirements.txt
-```
-
-```bash
-jupyter nbconvert --to notebook --execute --inplace 01_fig8b_identify_twin_astrocytes.ipynb
-```
-
-Run notebooks 02–08 the same way, using an R kernel for notebooks 03, 05 and 08. Random seeds are fixed in each notebook. The notebooks were run on a Linux server; no GPU is needed.
 
 ## License
 
